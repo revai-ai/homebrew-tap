@@ -1,6 +1,6 @@
 cask "unalyze-connect-staging" do
-  version "0.1.39"
-  sha256 "9c6d3035ca30d4ed375a7bc59fd698c34d24cdb49801e7851296b27248de4bd5"
+  version "0.1.40"
+  sha256 "c38f1aafec7a44c019143a422bfa52398a70194517c45b19fd2e03eac2de08f4"
 
   url "https://connect.base.un-alyze.com/staging/#{version}/unalyze-connect-#{version}-macos-aarch64.app.zip"
   name "Unalyze Connect (staging)"
