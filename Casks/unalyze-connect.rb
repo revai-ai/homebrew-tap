@@ -1,6 +1,6 @@
 cask "unalyze-connect" do
-  version "0.1.41"
-  sha256 "43de0a9632393ca3029e02c5284e96af451b5b0f5e658616843e3185f92fd798"
+  version "0.1.42"
+  sha256 "54624bca11a3115bb0e6ba9684c1bd9477dfa6778713c48c14a3aac107f28b14"
 
   url "https://connect.base.un-alyze.com/production/#{version}/unalyze-connect-#{version}-macos-aarch64.app.zip"
   name "Unalyze Connect"
